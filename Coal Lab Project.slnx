@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Coal Lab Project/Coal Lab Project.vcxproj" Id="b2408a35-dbe3-46aa-b392-8ef5ab9294d7" />
+</Solution>
